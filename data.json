@@ -1,6 +1,6 @@
 {
  "team": "2B",
- "updated": 1796064027,
+ "updated": 1796065232,
  "teamMeta": {
   "tag": "2B",
   "name": "2B Determined",
@@ -409,9 +409,9 @@
    "carHue": 20,
    "carFile": "ultima_small.png",
    "carImage": "https://www.nitrotype.com/cars/ultima_small.png",
-   "avgSpeed": 73,
+   "avgSpeed": 66,
    "highSpeed": 134,
-   "lifetimeRaces": 4301,
+   "lifetimeRaces": 4306,
    "teamRaces": 1246,
    "memberSince": 1793292197,
    "lastRace": 1796061241
