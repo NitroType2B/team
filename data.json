@@ -1,6 +1,6 @@
 {
  "team": "2B",
- "updated": 1796145621,
+ "updated": 1796146826,
  "teamMeta": {
   "tag": "2B",
   "name": "2B Determined",
@@ -664,12 +664,12 @@
    "carHue": 220,
    "carFile": "anaconda_small.png",
    "carImage": "https://www.nitrotype.com/cars/anaconda_small.png",
-   "avgSpeed": 57,
+   "avgSpeed": 63,
    "highSpeed": 77,
-   "lifetimeRaces": 391,
-   "teamRaces": 114,
+   "lifetimeRaces": 402,
+   "teamRaces": 121,
    "memberSince": 1794585958,
-   "lastRace": 1796058453
+   "lastRace": 1796146145
   },
   {
    "username": "1f00628c7818edb45331470d6fd128bb",
@@ -1475,7 +1475,7 @@
    "2026-11-28": 101,
    "2026-11-29": 101,
    "2026-11-30": 114,
-   "2026-12-01": 114
+   "2026-12-01": 121
   },
   "ama248ilad77jmateo": {
    "2026-11-13": 2,
