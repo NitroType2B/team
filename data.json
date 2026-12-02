@@ -1,6 +1,6 @@
 {
  "team": "2B",
- "updated": 1796228420,
+ "updated": 1796229619,
  "teamMeta": {
   "tag": "2B",
   "name": "2B Determined",
@@ -394,10 +394,10 @@
    "carImage": "https://www.nitrotype.com/cars/ultima_small.png",
    "avgSpeed": 66,
    "highSpeed": 134,
-   "lifetimeRaces": 4420,
-   "teamRaces": 1365,
+   "lifetimeRaces": 4428,
+   "teamRaces": 1373,
    "memberSince": 1793292197,
-   "lastRace": 1796204173
+   "lastRace": 1796228830
   },
   {
    "username": "f0777d8296a3ab4be2deeffe3590552e",
@@ -445,10 +445,10 @@
    "carImage": "https://www.nitrotype.com/cars/fully_leaded_small.png",
    "avgSpeed": 121,
    "highSpeed": 133,
-   "lifetimeRaces": 331,
-   "teamRaces": 263,
+   "lifetimeRaces": 332,
+   "teamRaces": 264,
    "memberSince": 1793905494,
-   "lastRace": 1796228383
+   "lastRace": 1796228539
   },
   {
    "username": "liljimbob1423",
@@ -1090,7 +1090,7 @@
    "2026-11-29": 1178,
    "2026-11-30": 1269,
    "2026-12-01": 1362,
-   "2026-12-02": 1365
+   "2026-12-02": 1373
   },
   "bf0f4ce150bfa53eafcdb990c9841a97": {
    "2026-11-09": 30,
@@ -1116,7 +1116,7 @@
    "2026-11-29": 250,
    "2026-11-30": 250,
    "2026-12-01": 262,
-   "2026-12-02": 263
+   "2026-12-02": 264
   },
   "hunterrr12376": {
    "2026-11-09": 26,
