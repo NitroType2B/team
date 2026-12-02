@@ -1,6 +1,6 @@
 {
  "team": "2B",
- "updated": 1796230823,
+ "updated": 1796232017,
  "teamMeta": {
   "tag": "2B",
   "name": "2B Determined",
@@ -389,15 +389,15 @@
    "title": "Jestermaxxing",
    "membership": "basic",
    "carId": 371,
-   "carHue": 0,
+   "carHue": 20,
    "carFile": "ultima_small.png",
    "carImage": "https://www.nitrotype.com/cars/ultima_small.png",
-   "avgSpeed": 72,
+   "avgSpeed": 53,
    "highSpeed": 134,
-   "lifetimeRaces": 4435,
-   "teamRaces": 1380,
+   "lifetimeRaces": 4446,
+   "teamRaces": 1390,
    "memberSince": 1793292197,
-   "lastRace": 1796230109
+   "lastRace": 1796231982
   },
   {
    "username": "f0777d8296a3ab4be2deeffe3590552e",
@@ -1090,7 +1090,7 @@
    "2026-11-29": 1178,
    "2026-11-30": 1269,
    "2026-12-01": 1362,
-   "2026-12-02": 1380
+   "2026-12-02": 1390
   },
   "bf0f4ce150bfa53eafcdb990c9841a97": {
    "2026-11-09": 30,
