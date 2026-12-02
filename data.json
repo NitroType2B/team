@@ -1,6 +1,6 @@
 {
  "team": "2B",
- "updated": 1796190017,
+ "updated": 1796192417,
  "teamMeta": {
   "tag": "2B",
   "name": "2B Determined",
@@ -35,9 +35,9 @@
    "carHue": 0,
    "carFile": "cerberus_small.png",
    "carImage": "https://www.nitrotype.com/cars/cerberus_small.png",
-   "avgSpeed": 102,
+   "avgSpeed": 160,
    "highSpeed": 220,
-   "lifetimeRaces": 256234,
+   "lifetimeRaces": 256237,
    "teamRaces": 0,
    "memberSince": 1794539250,
    "lastRace": 0
