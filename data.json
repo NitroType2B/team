@@ -1,6 +1,6 @@
 {
  "team": "2B",
- "updated": 1796235620,
+ "updated": 1796236816,
  "teamMeta": {
   "tag": "2B",
   "name": "2B Determined",
@@ -392,12 +392,12 @@
    "carHue": 60,
    "carFile": "ultima_small.png",
    "carImage": "https://www.nitrotype.com/cars/ultima_small.png",
-   "avgSpeed": 76,
+   "avgSpeed": 81,
    "highSpeed": 134,
-   "lifetimeRaces": 4469,
-   "teamRaces": 1414,
+   "lifetimeRaces": 4480,
+   "teamRaces": 1425,
    "memberSince": 1793292197,
-   "lastRace": 1796235531
+   "lastRace": 1796236603
   },
   {
    "username": "f0777d8296a3ab4be2deeffe3590552e",
@@ -598,10 +598,10 @@
    "carImage": "https://www.nitrotype.com/cars/hurricania_small.png",
    "avgSpeed": 44,
    "highSpeed": 56,
-   "lifetimeRaces": 997,
-   "teamRaces": 51,
+   "lifetimeRaces": 999,
+   "teamRaces": 53,
    "memberSince": 1795109071,
-   "lastRace": 1796151585
+   "lastRace": 1796236270
   },
   {
    "username": "numba9nine",
@@ -1090,7 +1090,7 @@
    "2026-11-29": 1178,
    "2026-11-30": 1269,
    "2026-12-01": 1362,
-   "2026-12-02": 1414
+   "2026-12-02": 1425
   },
   "bf0f4ce150bfa53eafcdb990c9841a97": {
    "2026-11-09": 30,
@@ -1827,7 +1827,7 @@
    "2026-11-29": 29,
    "2026-11-30": 29,
    "2026-12-01": 51,
-   "2026-12-02": 51
+   "2026-12-02": 53
   },
   "b4866d7018fdabd946bf86b64161372f": {
    "2026-11-19": 9,
