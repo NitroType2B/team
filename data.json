@@ -1,6 +1,6 @@
 {
  "team": "2B",
- "updated": 1796331620,
+ "updated": 1796332818,
  "teamMeta": {
   "tag": "2B",
   "name": "2B Determined",
@@ -564,10 +564,10 @@
    "carImage": "https://www.nitrotype.com/cars/stallion_small.png",
    "avgSpeed": 44,
    "highSpeed": 53,
-   "lifetimeRaces": 86,
-   "teamRaces": 0,
+   "lifetimeRaces": 87,
+   "teamRaces": 1,
    "memberSince": 1796084085,
-   "lastRace": 0
+   "lastRace": 1796332147
   },
   {
    "username": "588afc49b8ed31249f32c547599b3e62",
@@ -1923,7 +1923,7 @@
   "e81b0f6500414cfd44af9be72efcc997": {
    "2026-12-01": 0,
    "2026-12-02": 0,
-   "2026-12-03": 0
+   "2026-12-03": 1
   }
  }
 }
