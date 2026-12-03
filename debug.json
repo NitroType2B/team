@@ -9,7 +9,6 @@
  "carsFound": 469,
  "roles": [
   "Anime_409: member",
-  "470MassachusettsAve: member",
   "Asher8k: member",
   "Arc87611: member",
   "ImaginativeRedCaribou: officer",
@@ -53,7 +52,6 @@
  ],
  "memberships": [
   "Anime_409: gold",
-  "470MassachusettsAve: gold",
   "Asher8k: basic",
   "Arc87611: basic",
   "ImaginativeRedCaribou: gold",
@@ -106,7 +104,7 @@
   "minSpeed": 0,
   "autoRemove": 0,
   "otherRequirements": "NG/1500r 1M/300r || 37.5M Comp!  || Hundreds of millions given, over 15 years of gold given. https://nitrotype2b.github.io/team",
-  "members": 42,
+  "members": 41,
   "activePercent": 47,
   "searchable": 0,
   "enrollment": "auto",
