@@ -1,6 +1,6 @@
 {
  "team": "2B",
- "updated": 1796380817,
+ "updated": 1796382023,
  "teamMeta": {
   "tag": "2B",
   "name": "2B Determined",
@@ -372,7 +372,7 @@
    "title": "Jestermaxxing",
    "membership": "basic",
    "carId": 371,
-   "carHue": 60,
+   "carHue": 20,
    "carFile": "ultima_small.png",
    "carImage": "https://www.nitrotype.com/cars/ultima_small.png",
    "avgSpeed": 72,
