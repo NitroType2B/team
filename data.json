@@ -1,6 +1,6 @@
 {
  "team": "2B",
- "updated": 1796402417,
+ "updated": 1796403623,
  "teamMeta": {
   "tag": "2B",
   "name": "2B Determined",
@@ -71,10 +71,10 @@
    "carImage": "https://www.nitrotype.com/cars/171_small_1.png",
    "avgSpeed": 134,
    "highSpeed": 178,
-   "lifetimeRaces": 28242,
-   "teamRaces": 1030,
+   "lifetimeRaces": 28244,
+   "teamRaces": 1033,
    "memberSince": 1794100813,
-   "lastRace": 1796400296
+   "lastRace": 1796402500
   },
   {
    "username": "lifetime100",
@@ -375,12 +375,12 @@
    "carHue": 60,
    "carFile": "ultima_small.png",
    "carImage": "https://www.nitrotype.com/cars/ultima_small.png",
-   "avgSpeed": 75,
+   "avgSpeed": 73,
    "highSpeed": 134,
-   "lifetimeRaces": 4565,
-   "teamRaces": 1502,
+   "lifetimeRaces": 4566,
+   "teamRaces": 1511,
    "memberSince": 1793292197,
-   "lastRace": 1796401206
+   "lastRace": 1796402422
   },
   {
    "username": "f0777d8296a3ab4be2deeffe3590552e",
@@ -819,7 +819,7 @@
    "2026-12-01": 1005,
    "2026-12-02": 1011,
    "2026-12-03": 1017,
-   "2026-12-04": 1030
+   "2026-12-04": 1033
   },
   "lifetime100": {
    "2026-11-09": 89,
@@ -1094,7 +1094,7 @@
    "2026-12-01": 1362,
    "2026-12-02": 1426,
    "2026-12-03": 1501,
-   "2026-12-04": 1502
+   "2026-12-04": 1511
   },
   "bf0f4ce150bfa53eafcdb990c9841a97": {
    "2026-11-09": 30,
