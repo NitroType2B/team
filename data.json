@@ -1,6 +1,6 @@
 {
  "team": "2B",
- "updated": 1796666424,
+ "updated": 1796667618,
  "teamMeta": {
   "tag": "2B",
   "name": "2B Determined",
@@ -375,12 +375,12 @@
    "carHue": 60,
    "carFile": "ultima_small.png",
    "carImage": "https://www.nitrotype.com/cars/ultima_small.png",
-   "avgSpeed": 67,
+   "avgSpeed": 68,
    "highSpeed": 134,
-   "lifetimeRaces": 4686,
-   "teamRaces": 1567,
+   "lifetimeRaces": 4692,
+   "teamRaces": 1573,
    "memberSince": 1796665324,
-   "lastRace": 1796666115
+   "lastRace": 1796666987
   },
   {
    "username": "f0777d8296a3ab4be2deeffe3590552e",
@@ -1126,7 +1126,7 @@
    "2026-12-02": 1426,
    "2026-12-03": 1501,
    "2026-12-04": 1517,
-   "2026-12-07": 1567
+   "2026-12-07": 1573
   },
   "bf0f4ce150bfa53eafcdb990c9841a97": {
    "2026-11-09": 30,
