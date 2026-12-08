@@ -1,6 +1,6 @@
 {
  "team": "2B",
- "updated": 1796750418,
+ "updated": 1796751616,
  "teamMeta": {
   "tag": "2B",
   "name": "2B Determined",
@@ -474,15 +474,15 @@
    "title": "Original Gangster",
    "membership": "basic",
    "carId": 300,
-   "carHue": 180,
+   "carHue": 160,
    "carFile": "lit_train_small.png",
    "carImage": "https://www.nitrotype.com/cars/lit_train_small.png",
-   "avgSpeed": 41,
-   "highSpeed": 53,
-   "lifetimeRaces": 126,
-   "teamRaces": 42,
+   "avgSpeed": 43,
+   "highSpeed": 54,
+   "lifetimeRaces": 142,
+   "teamRaces": 58,
    "memberSince": 1793998918,
-   "lastRace": 1796750371
+   "lastRace": 1796751110
   },
   {
    "username": "ama248ilad77jmateo",
@@ -1234,7 +1234,7 @@
    "2026-12-05": 23,
    "2026-12-06": 23,
    "2026-12-07": 36,
-   "2026-12-08": 42
+   "2026-12-08": 58
   },
   "e89137c6d948fbd06cfde6ca3f2737d2": {
    "2026-11-09": 858,
