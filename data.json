@@ -1,11 +1,11 @@
 {
  "team": "2B",
- "updated": 1796743217,
+ "updated": 1796744417,
  "teamMeta": {
   "tag": "2B",
   "name": "2B Determined",
   "formedStamp": 1792979300,
-  "views": 873
+  "views": 874
  },
  "racers": [
   {
@@ -647,12 +647,12 @@
    "carHue": 240,
    "carFile": "spirit_racers_paper_crane2_small.png",
    "carImage": "https://www.nitrotype.com/cars/spirit_racers_paper_crane2_small.png",
-   "avgSpeed": 66,
+   "avgSpeed": 63,
    "highSpeed": 77,
-   "lifetimeRaces": 454,
-   "teamRaces": 177,
+   "lifetimeRaces": 465,
+   "teamRaces": 188,
    "memberSince": 1794585958,
-   "lastRace": 1796742884
+   "lastRace": 1796744070
   },
   {
    "username": "1f00628c7818edb45331470d6fd128bb",
@@ -1613,7 +1613,7 @@
    "2026-12-05": 174,
    "2026-12-06": 174,
    "2026-12-07": 174,
-   "2026-12-08": 177
+   "2026-12-08": 188
   },
   "ama248ilad77jmateo": {
    "2026-11-13": 2,
