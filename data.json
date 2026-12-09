@@ -1,6 +1,6 @@
 {
  "team": "2B",
- "updated": 1796842823,
+ "updated": 1796844018,
  "teamMeta": {
   "tag": "2B",
   "name": "2B Determined",
@@ -358,12 +358,12 @@
    "carHue": 0,
    "carFile": "131_small_1.png",
    "carImage": "https://www.nitrotype.com/cars/131_small_1.png",
-   "avgSpeed": 35,
+   "avgSpeed": 34,
    "highSpeed": 77,
-   "lifetimeRaces": 483,
-   "teamRaces": 30,
+   "lifetimeRaces": 486,
+   "teamRaces": 32,
    "memberSince": 1795115104,
-   "lastRace": 1796239611
+   "lastRace": 1796843949
   },
   {
    "username": "f0777d8296a3ab4be2deeffe3590552e",
@@ -446,9 +446,9 @@
    "avgSpeed": 33,
    "highSpeed": 41,
    "lifetimeRaces": 333,
-   "teamRaces": 82,
+   "teamRaces": 89,
    "memberSince": 1794000722,
-   "lastRace": 1796755317
+   "lastRace": 1796835231
   },
   {
    "username": "1a5e12e602bb813005d1fe89aeab6459",
@@ -463,9 +463,9 @@
    "avgSpeed": 45,
    "highSpeed": 54,
    "lifetimeRaces": 152,
-   "teamRaces": 59,
+   "teamRaces": 68,
    "memberSince": 1793998918,
-   "lastRace": 1796751768
+   "lastRace": 1796834228
   },
   {
    "username": "ama248ilad77jmateo",
@@ -548,9 +548,9 @@
    "avgSpeed": 46,
    "highSpeed": 58,
    "lifetimeRaces": 1076,
-   "teamRaces": 122,
+   "teamRaces": 130,
    "memberSince": 1795109071,
-   "lastRace": 1796406014
+   "lastRace": 1796836132
   },
   {
    "username": "numba9nine",
@@ -1179,7 +1179,7 @@
    "2026-12-06": 63,
    "2026-12-07": 73,
    "2026-12-08": 82,
-   "2026-12-09": 82
+   "2026-12-09": 89
   },
   "1a5e12e602bb813005d1fe89aeab6459": {
    "2026-11-09": 12,
@@ -1212,7 +1212,7 @@
    "2026-12-06": 23,
    "2026-12-07": 36,
    "2026-12-08": 59,
-   "2026-12-09": 59
+   "2026-12-09": 68
   },
   "e89137c6d948fbd06cfde6ca3f2737d2": {
    "2026-11-09": 858,
@@ -2034,7 +2034,7 @@
    "2026-12-06": 122,
    "2026-12-07": 122,
    "2026-12-08": 122,
-   "2026-12-09": 122
+   "2026-12-09": 130
   },
   "b4866d7018fdabd946bf86b64161372f": {
    "2026-11-19": 9,
@@ -2080,7 +2080,7 @@
    "2026-12-06": 30,
    "2026-12-07": 30,
    "2026-12-08": 30,
-   "2026-12-09": 30
+   "2026-12-09": 32
   },
   "wildfirex23": {
    "2026-11-19": 0,
