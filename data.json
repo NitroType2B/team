@@ -1,6 +1,6 @@
 {
  "team": "2B",
- "updated": 1796929143,
+ "updated": 1796929219,
  "teamMeta": {
   "tag": "2B",
   "name": "2B Determined",
@@ -545,12 +545,12 @@
    "carHue": 280,
    "carFile": "grid_small.png",
    "carImage": "https://www.nitrotype.com/cars/grid_small.png",
-   "avgSpeed": 47,
+   "avgSpeed": 46,
    "highSpeed": 58,
-   "lifetimeRaces": 1079,
-   "teamRaces": 130,
+   "lifetimeRaces": 1080,
+   "teamRaces": 134,
    "memberSince": 1795109071,
-   "lastRace": 1796836132
+   "lastRace": 1796929168
   },
   {
    "username": "numba9nine",
@@ -2051,7 +2051,7 @@
    "2026-12-07": 122,
    "2026-12-08": 122,
    "2026-12-09": 130,
-   "2026-12-10": 130
+   "2026-12-10": 134
   },
   "b4866d7018fdabd946bf86b64161372f": {
    "2026-11-19": 9,
