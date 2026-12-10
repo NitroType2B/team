@@ -1,6 +1,6 @@
 {
  "team": "2B",
- "updated": 1796934017,
+ "updated": 1796935216,
  "teamMeta": {
   "tag": "2B",
   "name": "2B Determined",
@@ -596,12 +596,12 @@
    "carHue": 60,
    "carFile": "rocketklaus_small.png",
    "carImage": "https://www.nitrotype.com/cars/rocketklaus_small.png",
-   "avgSpeed": 67,
+   "avgSpeed": 66,
    "highSpeed": 77,
-   "lifetimeRaces": 481,
-   "teamRaces": 204,
+   "lifetimeRaces": 486,
+   "teamRaces": 209,
    "memberSince": 1794585958,
-   "lastRace": 1796829861
+   "lastRace": 1796935140
   },
   {
    "username": "1f00628c7818edb45331470d6fd128bb",
@@ -1603,7 +1603,7 @@
    "2026-12-07": 174,
    "2026-12-08": 188,
    "2026-12-09": 204,
-   "2026-12-10": 204
+   "2026-12-10": 209
   },
   "ama248ilad77jmateo": {
    "2026-11-13": 2,
