@@ -1,6 +1,6 @@
 {
  "team": "2B",
- "updated": 1796936420,
+ "updated": 1796937618,
  "teamMeta": {
   "tag": "2B",
   "name": "2B Determined",
@@ -443,12 +443,12 @@
    "carHue": 180,
    "carFile": "corsamegalodor123_small.png",
    "carImage": "https://www.nitrotype.com/cars/corsamegalodor123_small.png",
-   "avgSpeed": 32,
+   "avgSpeed": 34,
    "highSpeed": 41,
-   "lifetimeRaces": 341,
-   "teamRaces": 97,
+   "lifetimeRaces": 342,
+   "teamRaces": 98,
    "memberSince": 1794000722,
-   "lastRace": 1796927894
+   "lastRace": 1796937003
   },
   {
    "username": "1a5e12e602bb813005d1fe89aeab6459",
@@ -1173,7 +1173,7 @@
    "2026-12-07": 73,
    "2026-12-08": 82,
    "2026-12-09": 89,
-   "2026-12-10": 97
+   "2026-12-10": 98
   },
   "1a5e12e602bb813005d1fe89aeab6459": {
    "2026-11-09": 12,
