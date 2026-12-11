@@ -1,11 +1,11 @@
 {
  "team": "2B",
- "updated": 1796997622,
+ "updated": 1796998818,
  "teamMeta": {
   "tag": "2B",
   "name": "2B Determined",
   "formedStamp": 1792979300,
-  "views": 891
+  "views": 892
  },
  "racers": [
   {
@@ -409,12 +409,12 @@
    "carHue": 0,
    "carFile": "131_small_1.png",
    "carImage": "https://www.nitrotype.com/cars/131_small_1.png",
-   "avgSpeed": 123,
+   "avgSpeed": 98,
    "highSpeed": 133,
-   "lifetimeRaces": 372,
-   "teamRaces": 304,
+   "lifetimeRaces": 381,
+   "teamRaces": 313,
    "memberSince": 1793905494,
-   "lastRace": 1796760453
+   "lastRace": 1796998770
   },
   {
    "username": "liljimbob1423",
@@ -1151,7 +1151,7 @@
    "2026-12-08": 304,
    "2026-12-09": 304,
    "2026-12-10": 304,
-   "2026-12-11": 304
+   "2026-12-11": 313
   },
   "hunterrr12376": {
    "2026-11-09": 26,
