@@ -1,6 +1,6 @@
 {
  "team": "2B",
- "updated": 1797014422,
+ "updated": 1797015619,
  "teamMeta": {
   "tag": "2B",
   "name": "2B Determined",
@@ -445,10 +445,10 @@
    "carImage": "https://www.nitrotype.com/cars/3241cdsewd_small.png",
    "avgSpeed": 30,
    "highSpeed": 41,
-   "lifetimeRaces": 385,
-   "teamRaces": 140,
+   "lifetimeRaces": 387,
+   "teamRaces": 143,
    "memberSince": 1794000722,
-   "lastRace": 1797014368
+   "lastRace": 1797014583
   },
   {
    "username": "1a5e12e602bb813005d1fe89aeab6459",
@@ -1186,7 +1186,7 @@
    "2026-12-08": 82,
    "2026-12-09": 89,
    "2026-12-10": 122,
-   "2026-12-11": 140
+   "2026-12-11": 143
   },
   "1a5e12e602bb813005d1fe89aeab6459": {
    "2026-11-09": 12,
