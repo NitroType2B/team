@@ -1,11 +1,11 @@
 {
  "team": "2B",
- "updated": 1797009617,
+ "updated": 1797010816,
  "teamMeta": {
   "tag": "2B",
   "name": "2B Determined",
   "formedStamp": 1792979300,
-  "views": 896
+  "views": 897
  },
  "racers": [
   {
@@ -360,10 +360,10 @@
    "carImage": "https://www.nitrotype.com/cars/70_small_1.png",
    "avgSpeed": 76,
    "highSpeed": 134,
-   "lifetimeRaces": 4935,
-   "teamRaces": 1780,
+   "lifetimeRaces": 4949,
+   "teamRaces": 1803,
    "memberSince": 1796915473,
-   "lastRace": 1797008388
+   "lastRace": 1797010090
   },
   {
    "username": "f0777d8296a3ab4be2deeffe3590552e",
@@ -596,12 +596,12 @@
    "carHue": 60,
    "carFile": "rocketklaus_small.png",
    "carImage": "https://www.nitrotype.com/cars/rocketklaus_small.png",
-   "avgSpeed": 68,
+   "avgSpeed": 64,
    "highSpeed": 77,
-   "lifetimeRaces": 500,
-   "teamRaces": 223,
+   "lifetimeRaces": 507,
+   "teamRaces": 230,
    "memberSince": 1794585958,
-   "lastRace": 1797002727
+   "lastRace": 1797009909
   },
   {
    "username": "1f00628c7818edb45331470d6fd128bb",
@@ -1116,7 +1116,7 @@
    "2026-12-08": 1642,
    "2026-12-09": 1642,
    "2026-12-10": 1734,
-   "2026-12-11": 1780
+   "2026-12-11": 1803
   },
   "bf0f4ce150bfa53eafcdb990c9841a97": {
    "2026-11-09": 30,
@@ -1625,7 +1625,7 @@
    "2026-12-08": 188,
    "2026-12-09": 204,
    "2026-12-10": 222,
-   "2026-12-11": 223
+   "2026-12-11": 230
   },
   "ama248ilad77jmateo": {
    "2026-11-13": 2,
