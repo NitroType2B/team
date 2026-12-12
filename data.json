@@ -1,11 +1,11 @@
 {
  "team": "2B",
- "updated": 1797044419,
+ "updated": 1797045617,
  "teamMeta": {
   "tag": "2B",
   "name": "2B Determined",
   "formedStamp": 1792979300,
-  "views": 898
+  "views": 899
  },
  "racers": [
   {
@@ -355,7 +355,7 @@
    "title": "Jestermaxxing",
    "membership": "gold",
    "carId": 70,
-   "carHue": 20,
+   "carHue": 220,
    "carFile": "70_small_1.png",
    "carImage": "https://www.nitrotype.com/cars/70_small_1.png",
    "avgSpeed": 75,
