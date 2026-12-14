@@ -1,6 +1,6 @@
 {
  "team": "2B",
- "updated": 1797282025,
+ "updated": 1797283215,
  "teamMeta": {
   "tag": "2B",
   "name": "2B Determined",
@@ -301,18 +301,18 @@
    "username": "clwaaa",
    "displayName": "mission",
    "role": "member",
-   "title": "Wampus Thwamper",
+   "title": "Catty Wampus",
    "membership": "basic",
    "carId": 257,
    "carHue": 140,
    "carFile": "lambouhuh_small.png",
    "carImage": "https://www.nitrotype.com/cars/lambouhuh_small.png",
-   "avgSpeed": 38,
+   "avgSpeed": 37,
    "highSpeed": 59,
-   "lifetimeRaces": 449,
-   "teamRaces": 63,
+   "lifetimeRaces": 458,
+   "teamRaces": 72,
    "memberSince": 1794604375,
-   "lastRace": 1797023858
+   "lastRace": 1797283013
   },
   {
    "username": "thebesttyper21212121",
@@ -1809,7 +1809,7 @@
    "2026-12-11": 63,
    "2026-12-12": 63,
    "2026-12-13": 63,
-   "2026-12-14": 63
+   "2026-12-14": 72
   },
   "b2a8cc3e769bbbcc0071e6593f8dd14a": {
    "2026-11-13": 14,
