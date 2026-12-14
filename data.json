@@ -1,6 +1,6 @@
 {
  "team": "2B",
- "updated": 1797278422,
+ "updated": 1797279619,
  "teamMeta": {
   "tag": "2B",
   "name": "2B Determined",
@@ -358,12 +358,12 @@
    "carHue": 340,
    "carFile": "r34rfcec_small.png",
    "carImage": "https://www.nitrotype.com/cars/r34rfcec_small.png",
-   "avgSpeed": 72,
+   "avgSpeed": 74,
    "highSpeed": 134,
-   "lifetimeRaces": 5122,
-   "teamRaces": 1978,
+   "lifetimeRaces": 5133,
+   "teamRaces": 1989,
    "memberSince": 1797267024,
-   "lastRace": 1797278391
+   "lastRace": 1797278858
   },
   {
    "username": "f0777d8296a3ab4be2deeffe3590552e",
@@ -1198,7 +1198,7 @@
    "2026-12-11": 1821,
    "2026-12-12": 1821,
    "2026-12-13": 1879,
-   "2026-12-14": 1978
+   "2026-12-14": 1989
   },
   "bf0f4ce150bfa53eafcdb990c9841a97": {
    "2026-11-09": 30,
