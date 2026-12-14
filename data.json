@@ -1,6 +1,6 @@
 {
  "team": "2B",
- "updated": 1797270018,
+ "updated": 1797271222,
  "teamMeta": {
   "tag": "2B",
   "name": "2B Determined",
@@ -360,10 +360,10 @@
    "carImage": "https://www.nitrotype.com/cars/r34rfcec_small.png",
    "avgSpeed": 81,
    "highSpeed": 134,
-   "lifetimeRaces": 5079,
-   "teamRaces": 1935,
+   "lifetimeRaces": 5083,
+   "teamRaces": 1939,
    "memberSince": 1797267024,
-   "lastRace": 1797269743
+   "lastRace": 1797270391
   },
   {
    "username": "f0777d8296a3ab4be2deeffe3590552e",
@@ -443,12 +443,12 @@
    "carHue": 0,
    "carFile": "136_small_1.png",
    "carImage": "https://www.nitrotype.com/cars/136_small_1.png",
-   "avgSpeed": 32,
+   "avgSpeed": 30,
    "highSpeed": 41,
-   "lifetimeRaces": 418,
-   "teamRaces": 174,
+   "lifetimeRaces": 427,
+   "teamRaces": 182,
    "memberSince": 1794000722,
-   "lastRace": 1797269964
+   "lastRace": 1797271153
   },
   {
    "username": "1a5e12e602bb813005d1fe89aeab6459",
@@ -1198,7 +1198,7 @@
    "2026-12-11": 1821,
    "2026-12-12": 1821,
    "2026-12-13": 1879,
-   "2026-12-14": 1935
+   "2026-12-14": 1939
   },
   "bf0f4ce150bfa53eafcdb990c9841a97": {
    "2026-11-09": 30,
@@ -1274,7 +1274,7 @@
    "2026-12-11": 153,
    "2026-12-12": 153,
    "2026-12-13": 153,
-   "2026-12-14": 174
+   "2026-12-14": 182
   },
   "1a5e12e602bb813005d1fe89aeab6459": {
    "2026-11-09": 12,
