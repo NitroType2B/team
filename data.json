@@ -1,6 +1,6 @@
 {
  "team": "2B",
- "updated": 1797260423,
+ "updated": 1797261616,
  "teamMeta": {
   "tag": "2B",
   "name": "2B Determined",
@@ -358,12 +358,12 @@
    "carHue": 60,
    "carFile": "r34rfcec_small.png",
    "carImage": "https://www.nitrotype.com/cars/r34rfcec_small.png",
-   "avgSpeed": 67,
+   "avgSpeed": 68,
    "highSpeed": 134,
-   "lifetimeRaces": 5024,
-   "teamRaces": 1880,
+   "lifetimeRaces": 5027,
+   "teamRaces": 1883,
    "memberSince": 1796915473,
-   "lastRace": 1797205414
+   "lastRace": 1797261024
   },
   {
    "username": "f0777d8296a3ab4be2deeffe3590552e",
@@ -598,10 +598,10 @@
    "carImage": "https://www.nitrotype.com/cars/136_small_1.png",
    "avgSpeed": 64,
    "highSpeed": 77,
-   "lifetimeRaces": 508,
-   "teamRaces": 231,
+   "lifetimeRaces": 510,
+   "teamRaces": 233,
    "memberSince": 1794585958,
-   "lastRace": 1797257849
+   "lastRace": 1797260737
   },
   {
    "username": "1f00628c7818edb45331470d6fd128bb",
@@ -1164,7 +1164,7 @@
    "2026-12-11": 1821,
    "2026-12-12": 1821,
    "2026-12-13": 1879,
-   "2026-12-14": 1880
+   "2026-12-14": 1883
   },
   "bf0f4ce150bfa53eafcdb990c9841a97": {
    "2026-11-09": 30,
@@ -1706,7 +1706,7 @@
    "2026-12-11": 230,
    "2026-12-12": 230,
    "2026-12-13": 230,
-   "2026-12-14": 231
+   "2026-12-14": 233
   },
   "ama248ilad77jmateo": {
    "2026-11-13": 2,
