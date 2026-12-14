@@ -1,11 +1,11 @@
 {
  "team": "2B",
- "updated": 1797273618,
+ "updated": 1797274820,
  "teamMeta": {
   "tag": "2B",
   "name": "2B Determined",
   "formedStamp": 1792979300,
-  "views": 920
+  "views": 921
  },
  "racers": [
   {
@@ -360,10 +360,10 @@
    "carImage": "https://www.nitrotype.com/cars/r34rfcec_small.png",
    "avgSpeed": 76,
    "highSpeed": 134,
-   "lifetimeRaces": 5091,
-   "teamRaces": 1947,
+   "lifetimeRaces": 5100,
+   "teamRaces": 1956,
    "memberSince": 1797267024,
-   "lastRace": 1797273505
+   "lastRace": 1797274615
   },
   {
    "username": "f0777d8296a3ab4be2deeffe3590552e",
@@ -409,12 +409,12 @@
    "carHue": 0,
    "carFile": "131_small_1.png",
    "carImage": "https://www.nitrotype.com/cars/131_small_1.png",
-   "avgSpeed": 103,
+   "avgSpeed": 99,
    "highSpeed": 133,
-   "lifetimeRaces": 388,
-   "teamRaces": 320,
+   "lifetimeRaces": 397,
+   "teamRaces": 329,
    "memberSince": 1793905494,
-   "lastRace": 1796999154
+   "lastRace": 1797274451
   },
   {
    "username": "liljimbob1423",
@@ -1198,7 +1198,7 @@
    "2026-12-11": 1821,
    "2026-12-12": 1821,
    "2026-12-13": 1879,
-   "2026-12-14": 1947
+   "2026-12-14": 1956
   },
   "bf0f4ce150bfa53eafcdb990c9841a97": {
    "2026-11-09": 30,
@@ -1236,7 +1236,7 @@
    "2026-12-11": 320,
    "2026-12-12": 320,
    "2026-12-13": 320,
-   "2026-12-14": 320
+   "2026-12-14": 329
   },
   "hunterrr12376": {
    "2026-11-09": 26,
