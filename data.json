@@ -1,6 +1,6 @@
 {
  "team": "2B",
- "updated": 1797226817,
+ "updated": 1797228021,
  "teamMeta": {
   "tag": "2B",
   "name": "2B Determined",
@@ -667,9 +667,9 @@
    "avgSpeed": 72,
    "highSpeed": 85,
    "lifetimeRaces": 20,
-   "teamRaces": 0,
+   "teamRaces": 7,
    "memberSince": 1797224991,
-   "lastRace": 0
+   "lastRace": 1797225367
   }
  ],
  "cars": {
@@ -2328,7 +2328,7 @@
    "2026-12-09": 1
   },
   "tamcc923": {
-   "2026-12-14": 0
+   "2026-12-14": 7
   }
  }
 }
