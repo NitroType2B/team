@@ -1,6 +1,6 @@
 {
  "team": "2B",
- "updated": 1797368419,
+ "updated": 1797369615,
  "teamMeta": {
   "tag": "2B",
   "name": "2B Determined",
@@ -307,12 +307,12 @@
    "carHue": 140,
    "carFile": "lambouhuh_small.png",
    "carImage": "https://www.nitrotype.com/cars/lambouhuh_small.png",
-   "avgSpeed": 37,
+   "avgSpeed": 36,
    "highSpeed": 59,
-   "lifetimeRaces": 458,
-   "teamRaces": 72,
+   "lifetimeRaces": 468,
+   "teamRaces": 82,
    "memberSince": 1794604375,
-   "lastRace": 1797283013
+   "lastRace": 1797369482
   },
   {
    "username": "thebesttyper21212121",
@@ -1852,7 +1852,7 @@
    "2026-12-12": 63,
    "2026-12-13": 63,
    "2026-12-14": 72,
-   "2026-12-15": 72
+   "2026-12-15": 82
   },
   "b2a8cc3e769bbbcc0071e6593f8dd14a": {
    "2026-11-13": 14,
