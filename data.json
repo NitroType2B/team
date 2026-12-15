@@ -1,6 +1,6 @@
 {
  "team": "2B",
- "updated": 1797363622,
+ "updated": 1797364818,
  "teamMeta": {
   "tag": "2B",
   "name": "2B Determined",
@@ -358,12 +358,12 @@
    "carHue": 220,
    "carFile": "xmaxx_white_knight_small.png",
    "carImage": "https://www.nitrotype.com/cars/xmaxx_white_knight_small.png",
-   "avgSpeed": 79,
+   "avgSpeed": 78,
    "highSpeed": 134,
-   "lifetimeRaces": 5222,
-   "teamRaces": 2078,
+   "lifetimeRaces": 5229,
+   "teamRaces": 2085,
    "memberSince": 1797267024,
-   "lastRace": 1797361669
+   "lastRace": 1797364228
   },
   {
    "username": "f0777d8296a3ab4be2deeffe3590552e",
@@ -1227,7 +1227,7 @@
    "2026-12-12": 1821,
    "2026-12-13": 1879,
    "2026-12-14": 1989,
-   "2026-12-15": 2078
+   "2026-12-15": 2085
   },
   "bf0f4ce150bfa53eafcdb990c9841a97": {
    "2026-11-09": 30,
