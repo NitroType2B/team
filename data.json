@@ -1,6 +1,6 @@
 {
  "team": "2B",
- "updated": 1797435618,
+ "updated": 1797436824,
  "teamMeta": {
   "tag": "2B",
   "name": "2B Determined",
@@ -460,12 +460,12 @@
    "carHue": 160,
    "carFile": "lit_train_small.png",
    "carImage": "https://www.nitrotype.com/cars/lit_train_small.png",
-   "avgSpeed": 51,
+   "avgSpeed": 50,
    "highSpeed": 57,
-   "lifetimeRaces": 182,
-   "teamRaces": 98,
+   "lifetimeRaces": 185,
+   "teamRaces": 101,
    "memberSince": 1793998918,
-   "lastRace": 1797355151
+   "lastRace": 1797436777
   },
   {
    "username": "ama248ilad77jmateo",
@@ -1357,7 +1357,7 @@
    "2026-12-13": 71,
    "2026-12-14": 84,
    "2026-12-15": 98,
-   "2026-12-16": 98
+   "2026-12-16": 101
   },
   "e89137c6d948fbd06cfde6ca3f2737d2": {
    "2026-11-09": 858,
