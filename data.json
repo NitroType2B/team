@@ -1,6 +1,6 @@
 {
  "team": "2B",
- "updated": 1797450021,
+ "updated": 1797451219,
  "teamMeta": {
   "tag": "2B",
   "name": "2B Determined",
@@ -358,12 +358,12 @@
    "carHue": 20,
    "carFile": "spirit_racers_final_seal_small.png",
    "carImage": "https://www.nitrotype.com/cars/spirit_racers_final_seal_small.png",
-   "avgSpeed": 75,
+   "avgSpeed": 72,
    "highSpeed": 134,
-   "lifetimeRaces": 5283,
-   "teamRaces": 2139,
+   "lifetimeRaces": 5289,
+   "teamRaces": 2145,
    "memberSince": 1797267024,
-   "lastRace": 1797447798
+   "lastRace": 1797450578
   },
   {
    "username": "f0777d8296a3ab4be2deeffe3590552e",
@@ -545,12 +545,12 @@
    "carHue": 280,
    "carFile": "grid_small.png",
    "carImage": "https://www.nitrotype.com/cars/grid_small.png",
-   "avgSpeed": 45,
+   "avgSpeed": 48,
    "highSpeed": 58,
-   "lifetimeRaces": 1083,
-   "teamRaces": 136,
+   "lifetimeRaces": 1092,
+   "teamRaces": 146,
    "memberSince": 1795109071,
-   "lastRace": 1797449967
+   "lastRace": 1797450467
   },
   {
    "username": "ac3b343cb95bc2cb55a5ac0900f0f946",
@@ -1236,7 +1236,7 @@
    "2026-12-13": 1879,
    "2026-12-14": 1989,
    "2026-12-15": 2085,
-   "2026-12-16": 2139
+   "2026-12-16": 2145
   },
   "bf0f4ce150bfa53eafcdb990c9841a97": {
    "2026-11-09": 30,
@@ -2335,7 +2335,7 @@
    "2026-12-13": 134,
    "2026-12-14": 134,
    "2026-12-15": 134,
-   "2026-12-16": 136
+   "2026-12-16": 146
   },
   "b4866d7018fdabd946bf86b64161372f": {
    "2026-11-19": 9,
