@@ -1,6 +1,6 @@
 {
  "team": "2B",
- "updated": 1797432017,
+ "updated": 1797433228,
  "teamMeta": {
   "tag": "2B",
   "name": "2B Determined",
@@ -341,12 +341,12 @@
    "carHue": 0,
    "carFile": "131_small_1.png",
    "carImage": "https://www.nitrotype.com/cars/131_small_1.png",
-   "avgSpeed": 35,
+   "avgSpeed": 36,
    "highSpeed": 77,
-   "lifetimeRaces": 496,
-   "teamRaces": 43,
+   "lifetimeRaces": 500,
+   "teamRaces": 47,
    "memberSince": 1795115104,
-   "lastRace": 1797431986
+   "lastRace": 1797432191
   },
   {
    "username": "travishaha12345",
@@ -2396,7 +2396,7 @@
    "2026-12-13": 35,
    "2026-12-14": 35,
    "2026-12-15": 35,
-   "2026-12-16": 43
+   "2026-12-16": 47
   },
   "wildfirex23": {
    "2026-11-19": 0,
