@@ -1,6 +1,6 @@
 {
  "team": "2B",
- "updated": 1797440437,
+ "updated": 1797441616,
  "teamMeta": {
   "tag": "2B",
   "name": "2B Determined",
@@ -358,9 +358,9 @@
    "carHue": 20,
    "carFile": "spirit_racers_final_seal_small.png",
    "carImage": "https://www.nitrotype.com/cars/spirit_racers_final_seal_small.png",
-   "avgSpeed": 75,
+   "avgSpeed": 76,
    "highSpeed": 134,
-   "lifetimeRaces": 5237,
+   "lifetimeRaces": 5240,
    "teamRaces": 2093,
    "memberSince": 1797267024,
    "lastRace": 1797438268
