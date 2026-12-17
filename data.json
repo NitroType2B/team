@@ -1,6 +1,6 @@
 {
  "team": "2B",
- "updated": 1797514821,
+ "updated": 1797516024,
  "teamMeta": {
   "tag": "2B",
   "name": "2B Determined",
@@ -579,12 +579,12 @@
    "carHue": 0,
    "carFile": "145_small_1.png",
    "carImage": "https://www.nitrotype.com/cars/145_small_1.png",
-   "avgSpeed": 102,
+   "avgSpeed": 96,
    "highSpeed": 132,
-   "lifetimeRaces": 2383,
-   "teamRaces": 342,
+   "lifetimeRaces": 2388,
+   "teamRaces": 347,
    "memberSince": 1794703032,
-   "lastRace": 1797514759
+   "lastRace": 1797515860
   },
   {
    "username": "tran1learningkolemak",
@@ -2121,7 +2121,7 @@
    "2026-12-14": 320,
    "2026-12-15": 320,
    "2026-12-16": 320,
-   "2026-12-17": 342
+   "2026-12-17": 347
   },
   "hellotyper2": {
    "2026-11-15": 3,
