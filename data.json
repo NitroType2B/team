@@ -1,6 +1,6 @@
 {
  "team": "2B",
- "updated": 1797526821,
+ "updated": 1797528017,
  "teamMeta": {
   "tag": "2B",
   "name": "2B Determined",
@@ -360,10 +360,10 @@
    "carImage": "https://www.nitrotype.com/cars/spirit_racers_final_seal_small.png",
    "avgSpeed": 78,
    "highSpeed": 134,
-   "lifetimeRaces": 5315,
-   "teamRaces": 2158,
+   "lifetimeRaces": 5329,
+   "teamRaces": 2183,
    "memberSince": 1797267024,
-   "lastRace": 1797524675
+   "lastRace": 1797527296
   },
   {
    "username": "f0777d8296a3ab4be2deeffe3590552e",
@@ -542,15 +542,15 @@
    "title": "Flow State",
    "membership": "basic",
    "carId": 207,
-   "carHue": 180,
+   "carHue": 160,
    "carFile": "grid_small.png",
    "carImage": "https://www.nitrotype.com/cars/grid_small.png",
-   "avgSpeed": 49,
+   "avgSpeed": 48,
    "highSpeed": 58,
-   "lifetimeRaces": 1103,
-   "teamRaces": 149,
+   "lifetimeRaces": 1124,
+   "teamRaces": 171,
    "memberSince": 1795109071,
-   "lastRace": 1797526189
+   "lastRace": 1797527402
   },
   {
    "username": "ac3b343cb95bc2cb55a5ac0900f0f946",
@@ -579,12 +579,12 @@
    "carHue": 240,
    "carFile": "143_small_1.png",
    "carImage": "https://www.nitrotype.com/cars/143_small_1.png",
-   "avgSpeed": 97,
+   "avgSpeed": 98,
    "highSpeed": 132,
-   "lifetimeRaces": 2410,
-   "teamRaces": 362,
+   "lifetimeRaces": 2415,
+   "teamRaces": 369,
    "memberSince": 1794703032,
-   "lastRace": 1797526155
+   "lastRace": 1797526582
   },
   {
    "username": "9a5427391e18bf89571c86ecd413b1a8",
@@ -1228,7 +1228,7 @@
    "2026-12-14": 1989,
    "2026-12-15": 2085,
    "2026-12-16": 2148,
-   "2026-12-17": 2158
+   "2026-12-17": 2183
   },
   "bf0f4ce150bfa53eafcdb990c9841a97": {
    "2026-11-09": 30,
@@ -2103,7 +2103,7 @@
    "2026-12-14": 320,
    "2026-12-15": 320,
    "2026-12-16": 320,
-   "2026-12-17": 362
+   "2026-12-17": 369
   },
   "hellotyper2": {
    "2026-11-15": 3,
@@ -2353,7 +2353,7 @@
    "2026-12-14": 134,
    "2026-12-15": 134,
    "2026-12-16": 146,
-   "2026-12-17": 149
+   "2026-12-17": 171
   },
   "b4866d7018fdabd946bf86b64161372f": {
    "2026-11-19": 9,
