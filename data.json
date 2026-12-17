@@ -1,6 +1,6 @@
 {
  "team": "2B",
- "updated": 1797547237,
+ "updated": 1797549614,
  "teamMeta": {
   "tag": "2B",
   "name": "2B Determined",
@@ -576,15 +576,15 @@
    "title": "Forever in First",
    "membership": "gold",
    "carId": 497,
-   "carHue": 40,
+   "carHue": 60,
    "carFile": "subzero_slr_small.png",
    "carImage": "https://www.nitrotype.com/cars/subzero_slr_small.png",
    "avgSpeed": 107,
    "highSpeed": 132,
-   "lifetimeRaces": 2439,
-   "teamRaces": 398,
+   "lifetimeRaces": 2454,
+   "teamRaces": 413,
    "memberSince": 1794703032,
-   "lastRace": 1797529539
+   "lastRace": 1797548788
   },
   {
    "username": "nikooo124",
@@ -2104,7 +2104,7 @@
    "2026-12-14": 320,
    "2026-12-15": 320,
    "2026-12-16": 320,
-   "2026-12-17": 398
+   "2026-12-17": 413
   },
   "hellotyper2": {
    "2026-11-15": 3,
