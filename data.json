@@ -1,6 +1,6 @@
 {
  "team": "2B",
- "updated": 1797517228,
+ "updated": 1797518415,
  "teamMeta": {
   "tag": "2B",
   "name": "2B Determined",
@@ -579,12 +579,12 @@
    "carHue": 0,
    "carFile": "145_small_1.png",
    "carImage": "https://www.nitrotype.com/cars/145_small_1.png",
-   "avgSpeed": 95,
+   "avgSpeed": 97,
    "highSpeed": 132,
-   "lifetimeRaces": 2390,
-   "teamRaces": 349,
+   "lifetimeRaces": 2393,
+   "teamRaces": 352,
    "memberSince": 1794703032,
-   "lastRace": 1797517199
+   "lastRace": 1797517338
   },
   {
    "username": "tran1learningkolemak",
@@ -649,10 +649,10 @@
    "carImage": "https://www.nitrotype.com/cars/136_small_1.png",
    "avgSpeed": 63,
    "highSpeed": 77,
-   "lifetimeRaces": 531,
-   "teamRaces": 254,
+   "lifetimeRaces": 548,
+   "teamRaces": 264,
    "memberSince": 1794585958,
-   "lastRace": 1797437620
+   "lastRace": 1797517782
   },
   {
    "username": "1f00628c7818edb45331470d6fd128bb",
@@ -1825,7 +1825,7 @@
    "2026-12-14": 243,
    "2026-12-15": 253,
    "2026-12-16": 254,
-   "2026-12-17": 254
+   "2026-12-17": 264
   },
   "ama248ilad77jmateo": {
    "2026-11-13": 2,
@@ -2121,7 +2121,7 @@
    "2026-12-14": 320,
    "2026-12-15": 320,
    "2026-12-16": 320,
-   "2026-12-17": 349
+   "2026-12-17": 352
   },
   "hellotyper2": {
    "2026-11-15": 3,
