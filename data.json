@@ -1,6 +1,6 @@
 {
  "team": "2B",
- "updated": 1797616827,
+ "updated": 1797618027,
  "teamMeta": {
   "tag": "2B",
   "name": "2B Determined",
@@ -256,12 +256,12 @@
    "carHue": 0,
    "carFile": "f35_small.png",
    "carImage": "https://www.nitrotype.com/cars/f35_small.png",
-   "avgSpeed": 116,
+   "avgSpeed": 117,
    "highSpeed": 131,
-   "lifetimeRaces": 715,
-   "teamRaces": 49,
+   "lifetimeRaces": 716,
+   "teamRaces": 50,
    "memberSince": 1794861065,
-   "lastRace": 1797561912
+   "lastRace": 1797617387
   },
   {
    "username": "ab9e10f06ae77ced2d67f287f8d94501",
@@ -290,12 +290,12 @@
    "carHue": 0,
    "carFile": "party_sleigh_small.png",
    "carImage": "https://www.nitrotype.com/cars/party_sleigh_small.png",
-   "avgSpeed": 70,
+   "avgSpeed": 68,
    "highSpeed": 86,
-   "lifetimeRaces": 7559,
-   "teamRaces": 35,
+   "lifetimeRaces": 7560,
+   "teamRaces": 37,
    "memberSince": 1797552184,
-   "lastRace": 1797616763
+   "lastRace": 1797616860
   },
   {
    "username": "10926d592c97ad37a9c79614491cc0c9",
@@ -599,9 +599,9 @@
    "avgSpeed": 104,
    "highSpeed": 132,
    "lifetimeRaces": 2531,
-   "teamRaces": 489,
+   "teamRaces": 490,
    "memberSince": 1794703032,
-   "lastRace": 1797616754
+   "lastRace": 1797616805
   },
   {
    "username": "nikooo124",
@@ -2133,7 +2133,7 @@
    "2026-12-15": 320,
    "2026-12-16": 320,
    "2026-12-17": 413,
-   "2026-12-18": 489
+   "2026-12-18": 490
   },
   "hellotyper2": {
    "2026-11-15": 3,
@@ -2256,7 +2256,7 @@
    "2026-12-15": 48,
    "2026-12-16": 48,
    "2026-12-17": 48,
-   "2026-12-18": 49
+   "2026-12-18": 50
   },
   "ezrarules": {
    "2026-11-17": 2
@@ -2538,7 +2538,7 @@
    "2026-12-17": 0
   },
   "5934uk09879990": {
-   "2026-12-18": 35
+   "2026-12-18": 37
   }
  }
 }
