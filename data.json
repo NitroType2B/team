@@ -1,6 +1,6 @@
 {
  "team": "2B",
- "updated": 1797600021,
+ "updated": 1797601221,
  "teamMeta": {
   "tag": "2B",
   "name": "2B Determined",
@@ -588,7 +588,7 @@
   },
   {
    "username": "numba9nine",
-   "displayName": "treski",
+   "displayName": "tre___",
    "role": "member",
    "title": "Forever in First",
    "membership": "gold",
@@ -596,12 +596,12 @@
    "carHue": 60,
    "carFile": "subzero_slr_small.png",
    "carImage": "https://www.nitrotype.com/cars/subzero_slr_small.png",
-   "avgSpeed": 107,
+   "avgSpeed": 104,
    "highSpeed": 132,
-   "lifetimeRaces": 2454,
-   "teamRaces": 413,
+   "lifetimeRaces": 2458,
+   "teamRaces": 417,
    "memberSince": 1794703032,
-   "lastRace": 1797548788
+   "lastRace": 1797600910
   },
   {
    "username": "nikooo124",
@@ -2134,7 +2134,7 @@
    "2026-12-15": 320,
    "2026-12-16": 320,
    "2026-12-17": 413,
-   "2026-12-18": 413
+   "2026-12-18": 417
   },
   "hellotyper2": {
    "2026-11-15": 3,
