@@ -1,11 +1,11 @@
 {
  "team": "2B",
- "updated": 1797709636,
+ "updated": 1797710422,
  "teamMeta": {
   "tag": "2B",
   "name": "2B Determined",
   "formedStamp": 1792979300,
-  "views": 958
+  "views": 960
  },
  "racers": [
   {
@@ -596,12 +596,12 @@
    "carHue": 260,
    "carFile": "cads34q23_small.png",
    "carImage": "https://www.nitrotype.com/cars/cads34q23_small.png",
-   "avgSpeed": 104,
+   "avgSpeed": 107,
    "highSpeed": 132,
-   "lifetimeRaces": 2531,
-   "teamRaces": 490,
+   "lifetimeRaces": 2541,
+   "teamRaces": 499,
    "memberSince": 1794703032,
-   "lastRace": 1797616805
+   "lastRace": 1797710361
   },
   {
    "username": "nikooo124",
@@ -2162,7 +2162,7 @@
    "2026-12-16": 320,
    "2026-12-17": 413,
    "2026-12-18": 490,
-   "2026-12-19": 490
+   "2026-12-19": 499
   },
   "hellotyper2": {
    "2026-11-15": 3,
