@@ -1,6 +1,6 @@
 {
  "team": "2B",
- "updated": 1797987623,
+ "updated": 1797988820,
  "teamMeta": {
   "tag": "2B",
   "name": "2B Determined",
@@ -562,12 +562,12 @@
    "carHue": 0,
    "carFile": "tempest_small.png",
    "carImage": "https://www.nitrotype.com/cars/tempest_small.png",
-   "avgSpeed": 63,
+   "avgSpeed": 65,
    "highSpeed": 84,
-   "lifetimeRaces": 473,
-   "teamRaces": 16,
+   "lifetimeRaces": 477,
+   "teamRaces": 19,
    "memberSince": 1797905361,
-   "lastRace": 1797906855
+   "lastRace": 1797988758
   },
   {
    "username": "nikooo124",
@@ -2704,7 +2704,7 @@
   },
   "621f610acf5865344f33baf3e679f9ca": {
    "2026-12-22": 16,
-   "2026-12-23": 16
+   "2026-12-23": 19
   }
  }
 }
