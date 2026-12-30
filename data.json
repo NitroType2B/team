@@ -1,11 +1,11 @@
 {
  "team": "2B",
- "updated": 1798656033,
+ "updated": 1798657225,
  "teamMeta": {
   "tag": "2B",
   "name": "2B Determined",
   "formedStamp": 1792979300,
-  "views": 981
+  "views": 982
  },
  "racers": [
   {
@@ -358,12 +358,12 @@
    "carHue": 20,
    "carFile": "spirit_racers_final_seal_small.png",
    "carImage": "https://www.nitrotype.com/cars/spirit_racers_final_seal_small.png",
-   "avgSpeed": 76,
+   "avgSpeed": 74,
    "highSpeed": 134,
-   "lifetimeRaces": 5370,
-   "teamRaces": 2226,
+   "lifetimeRaces": 5376,
+   "teamRaces": 2232,
    "memberSince": 1797267024,
-   "lastRace": 1798655438
+   "lastRace": 1798657103
   },
   {
    "username": "f0777d8296a3ab4be2deeffe3590552e",
@@ -670,6 +670,23 @@
    "teamRaces": 7,
    "memberSince": 1797224991,
    "lastRace": 1797225367
+  },
+  {
+   "username": "travvy122",
+   "displayName": "Ketsui-Alt",
+   "role": "member",
+   "title": "Filthy Rich",
+   "membership": "basic",
+   "carId": 257,
+   "carHue": 220,
+   "carFile": "lambouhuh_small.png",
+   "carImage": "https://www.nitrotype.com/cars/lambouhuh_small.png",
+   "avgSpeed": 74,
+   "highSpeed": 93,
+   "lifetimeRaces": 12,
+   "teamRaces": 1,
+   "memberSince": 1798656654,
+   "lastRace": 1798656702
   }
  ],
  "cars": {
@@ -1324,7 +1341,7 @@
    "2026-12-27": 2209,
    "2026-12-28": 2209,
    "2026-12-29": 2209,
-   "2026-12-30": 2226
+   "2026-12-30": 2232
   },
   "bf0f4ce150bfa53eafcdb990c9841a97": {
    "2026-11-09": 30,
@@ -2988,6 +3005,9 @@
    "2026-12-28": 0,
    "2026-12-29": 0,
    "2026-12-30": 0
+  },
+  "travvy122": {
+   "2026-12-30": 1
   }
  }
 }
