@@ -106,7 +106,7 @@
   "activePercent": 30,
   "searchable": 0,
   "enrollment": "auto",
-  "leagueID": 2189730,
+  "leagueID": null,
   "leagueTier": 9,
   "highestLeagueTier": 9,
   "profileViews": 984,
