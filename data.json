@@ -1,6 +1,6 @@
 {
  "team": "2B",
- "updated": 1798815618,
+ "updated": 1798816815,
  "teamMeta": {
   "tag": "2B",
   "name": "2B Determined",
@@ -568,23 +568,6 @@
    "teamRaces": 0,
    "memberSince": 1797267012,
    "lastRace": 0
-  },
-  {
-   "username": "tms3_leader_og",
-   "displayName": "TMS3_NitroDrifter",
-   "role": "member",
-   "title": "Happy New Year!",
-   "membership": "gold",
-   "carId": 479,
-   "carHue": 0,
-   "carFile": "spirit_racers_final_seal_small.png",
-   "carImage": "https://www.nitrotype.com/cars/spirit_racers_final_seal_small.png",
-   "avgSpeed": 52,
-   "highSpeed": 176,
-   "lifetimeRaces": 4360,
-   "teamRaces": 5,
-   "memberSince": 1798814125,
-   "lastRace": 1798815218
   },
   {
    "username": "621f610acf5865344f33baf3e679f9ca",
